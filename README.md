@@ -9,7 +9,7 @@
 
 **A declarative NixOS distribution for the full Cardano stack — one base, four profiles.**
 
-![NixOS](https://img.shields.io/badge/NixOS-unstable%20%C2%B7%20flakes-black?style=flat-square&logo=nixos&logoColor=white&labelColor=black)
+![NixOS](https://img.shields.io/badge/NixOS-26.11%20%C2%B7%20flakes-black?style=flat-square&logo=nixos&logoColor=white&labelColor=black)
 ![Cardano](https://img.shields.io/badge/Cardano-node%2011.0.1-black?style=flat-square&logo=cardano&logoColor=white&labelColor=black)
 ![Platforms](https://img.shields.io/badge/platforms-x86__64%20%C2%B7%20aarch64-black?style=flat-square&labelColor=black)
 ![License](https://img.shields.io/badge/license-Apache--2.0-black?style=flat-square&labelColor=black)
